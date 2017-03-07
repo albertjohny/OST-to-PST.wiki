@@ -30,6 +30,7 @@ There exist a number of methods, which allows user to convert offline OST to PST
 **A. Manual Method**
 
 OST file can be saved as PST manually by the user, without downloading any additional applications in the following three ways:
+
 **1. Export Data to PST**
 The in-built “Export” utility can be used to save the OST file as PST. It will allow users to export the OST file as PST as well as CSV format. However, this approach is not much effective as it leads to incomplete data conversion.
 
