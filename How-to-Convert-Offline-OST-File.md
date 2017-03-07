@@ -32,15 +32,19 @@ There exist a number of methods, which allows user to convert offline OST to PST
 OST file can be saved as PST manually by the user, without downloading any additional applications in the following three ways:
 
 **1. Export Data to PST**
+
 The in-built “Export” utility can be used to save the OST file as PST. It will allow users to export the OST file as PST as well as CSV format. However, this approach is not much effective as it leads to incomplete data conversion.
 
 **2. Move to New PST**
+
 The individual items of OST files can be dragged and dropped to a new PST file. As each item needs to be moved individually to Outlook PST, this method will be very time consuming in case of bulk- sized OST file.
 
 **3. Archive**
+
 Archiving the mailbox items is one of the tricks to move the OST mailbox items into PST format. This is useful mainly for complete OST file archiving. However, contacts cannot be archived by this method.
 
 **B. Third Party Applications**
+
 Another alternative is to use any of the efficient third party applications for[OST to PST](http://www.ostpst.convertostpst.com/) conversion. One such well-known software is OST to PST Converter, which allows user to save bulk OST files to PST within few easy steps. Users can choose to save various OST items such as emails, calendars, contacts, appointments into PST file format. The attachments associated with the emails can be previewed and saved as PST files. The tool also offers to recover damaged OST files. Hence, it can be considered as an effective medium to save OST files as PST without any data loss.
 
 Conclusion:
